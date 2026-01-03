@@ -1,0 +1,53 @@
+# Nim build artifacts
+bin/
+nimcache/
+*.exe
+*.dll
+*.dylib
+*.so
+
+# Compiled binaries (no extension, in various locations)
+scripts/import_data
+scripts/etl_demo
+scripts/etl_demo_kamishiro
+scripts/etl_demo_with_reconciliation
+scripts/dashboard_api_demo
+tests/test_*
+!tests/*.nim
+
+# Debug symbols
+*.dSYM/
+
+# Database files
+data/*.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Nimble package cache
+~/.nimble/
+
+# Test coverage
+coverage/
+*.lcov
